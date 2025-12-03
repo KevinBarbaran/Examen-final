@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "837637663246",
+    "project_id": "coursemaster2790",
+    "storage_bucket": "coursemaster2790.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:837637663246:android:9499dd25e659d7b16daa5f",
+        "android_client_info": {
+          "package_name": "com.tecsup.coursemaster"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4aMBp1Hcgo-pCOXLIvGoi1d2XP5BZrXg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
